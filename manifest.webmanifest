@@ -1,0 +1,15 @@
+{
+  "name": "diarrhea drugs 30  11",
+  "short_name": "diarrhea drugs 30  11",
+  "id": "com.example.gamenamedrugamyrizol",
+  "description": "",
+  "orientation": "portrait",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "amrizole Syrp.jpg",
+        "sizes": "36x36"
+      }]
+}
